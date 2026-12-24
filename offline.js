@@ -1,4 +1,4 @@
-const cacheName='freemix-public-46e6d6006022c1be', files=["/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/index-BqdUbm_j.js","/assets/index-GYS5vLDx.css","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"];
+const cacheName='freemix-public-117e22bd462e435d', files=["/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/index-D1lRGJ-7.js","/assets/index-DTaHyYY2.css","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"];
 // Only assets from the public build belong here. Audio and projects stay in IndexedDB.
 self.addEventListener("install", (event) => {
   event.waitUntil(
