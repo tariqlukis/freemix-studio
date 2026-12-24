@@ -1,4 +1,4 @@
-const cacheName='freemix-public-357d458f22ac82a7', files=["/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/index-C9o9UXJk.css","/assets/index-DP1eETW0.js","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"];
+const cacheName='freemix-public-46e6d6006022c1be', files=["/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/index-BqdUbm_j.js","/assets/index-GYS5vLDx.css","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"];
 // Only assets from the public build belong here. Audio and projects stay in IndexedDB.
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -6,7 +6,12 @@ self.addEventListener("install", (event) => {
       .open(cacheName)
       .then((cache) =>
         cache.addAll(
-          files.map((path) => new Request(new URL(path.slice(1), self.registration.scope), { cache: "reload" })),
+          files.map(
+            (path) =>
+              new Request(new URL(path.slice(1), self.registration.scope), {
+                cache: "reload",
+              }),
+          ),
         ),
       ),
   );
@@ -26,10 +31,10 @@ self.addEventListener("fetch", (event) => {
   const req = event.request;
   const url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== location.origin) return;
-  const scope=new URL(self.registration.scope).pathname;
- if(!url.pathname.startsWith(scope))return;
- const relative="/"+url.pathname.slice(scope.length);
- const path =
+  const scope = new URL(self.registration.scope).pathname;
+  if (!url.pathname.startsWith(scope)) return;
+  const relative = "/" + url.pathname.slice(scope.length);
+  const path =
     req.mode === "navigate" && ["/", "/index.html"].includes(relative)
       ? "/"
       : relative;
@@ -37,7 +42,9 @@ self.addEventListener("fetch", (event) => {
   event.respondWith(
     (async () => {
       const cache = await caches.open(cacheName);
-      const saved = await cache.match(new URL(path.slice(1), self.registration.scope));
+      const saved = await cache.match(
+        new URL(path.slice(1), self.registration.scope),
+      );
       return saved ?? fetch(req);
     })(),
   );
