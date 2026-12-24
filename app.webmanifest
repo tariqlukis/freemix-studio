@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "FreeMix",
+  "short_name": "FreeMix",
+  "description": "Where creativity sounds free.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17171c",
+  "theme_color": "#17171c",
+  "icons": [
+    {
+      "src": "./app-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "./app-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
