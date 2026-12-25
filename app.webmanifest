@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "FreeMix",
-  "short_name": "FreeMix",
-  "description": "Where creativity sounds free.",
+  "name": "FREE-MIX",
+  "short_name": "FREE-MIX",
+  "description": "Where creativity sounds FREE.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
