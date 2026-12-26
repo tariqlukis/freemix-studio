@@ -1,4 +1,4 @@
-const cacheName='freemix-public-6a4b371742b4f27a', files=["/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/freemix-art-Bt4atdon.jpg","/assets/index-BhdK0IWl.js","/assets/index-Dh9JBZ0L.css","/assets/loudness-worker-BSLqcM2I.js","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"];
+const cacheName='freemix-public-5377a045e55a8df2', files=["/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/freemix-art-Bt4atdon.jpg","/assets/index-DOsIZC93.css","/assets/index-zap09hgi.js","/assets/loudness-worker-BSLqcM2I.js","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2"];
 // Only assets from the public build belong here. Audio and projects stay in IndexedDB.
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -48,4 +48,21 @@ self.addEventListener("fetch", (event) => {
       return saved ?? fetch(req);
     })(),
   );
+});
+
+
+// A waiting worker must never force-reload an active Studio or Decks window.
+// Only the explicit Home update action can request activation, and only with one app window.
+self.addEventListener("message", (event) => {
+  if (event.data?.type !== "FREEMIX_ACTIVATE_UPDATE" || !event.ports[0]) return;
+  event.waitUntil((async () => {
+    const windows = (await self.clients.matchAll({ type: "window", includeUncontrolled: true }))
+      .filter(client => client.url.startsWith(self.registration.scope));
+    if (windows.length !== 1 || windows[0].id !== event.source?.id) {
+      event.ports[0].postMessage({ status: "other-tabs" });
+      return;
+    }
+    event.ports[0].postMessage({ status: "activate" });
+    await self.skipWaiting();
+  })());
 });
