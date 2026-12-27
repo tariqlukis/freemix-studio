@@ -47,11 +47,12 @@
 <section id="fm-ads" aria-labelledby="fm-ads-title">
 <h2 id="fm-ads-title" tabindex="-1">Our Ad Policy</h2>
 <div>
-<p>FREEMIX doesn’t run ads today. If we introduce sponsorships, they’ll help keep creative tools FREE. You’ll never have to watch an ad to record a take, use a tool, save a project or export your work.</p>
-<p>There’s no room for ads in the middle of a song or a creative session. Recording, editing, mixing, performing, drawing and exporting will stay FREE of ads. You’ll be able to work offline without loading an ad.</p>
+<p>FREEMIX doesn’t run ads today. If we introduce ads, they may appear as clearly labeled side banners on any page, including active creative workspaces. Sponsorships would help keep the tools FREE.</p>
+<p>Ads will be limited in creative workspaces and will never affect your creative workflow. At most, you’ll see one silent, static banner in unused side space. If it would take space away from your work, cover a control or slow anything down, it won’t appear.</p>
+<p>You’ll never have to interact with an ad to use a tool, save a project or export your work. Music will play without interruption, and offline features will work without loading ads.</p>
 <details><summary>Where Could Ads Appear?</summary>
-<p>We’d allow up to two placements on Home and one in the project browser. You might also see an occasional sponsor in a library or a silent banner in PLAYER. Music would keep playing uninterrupted.</p>
-<p>We’d label every placement, generally show only one at a time and start without automatic refreshes. We’d review feedback and performance before expanding.</p></details>
+<p>Every page is eligible, including HOME, MY PROJECTS, STUDIO, LAB, DECKS, PLAYER, ART LAB and OUR MISSION. Banners would sit beside the content. If there isn’t enough room, we’ll leave the banner out.</p>
+<p>We’d normally show one banner at a time, with no automatic refreshes at launch. We’d review feedback and performance before expanding.</p></details>
 <details><summary>What’s Off Limits?</summary>
 <p>No fullscreen pop-ups, forced redirects, unskippable videos or autoplay sound. No ads disguised as tools. We won’t put watermarks on your work or restrict features because you use an ad blocker.</p></details>
 <details><summary>What About My Privacy?</summary>
