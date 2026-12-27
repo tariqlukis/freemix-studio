@@ -30,6 +30,8 @@
  #fm-mission #fm-ads{scroll-margin-top:80px}
  #fm-mission .controls .ad-link{margin-left:auto;margin-right:18px;font:700 14px Manrope,Arial,sans-serif;text-decoration:none;padding:10px 0}
  #fm-mission .ad-link:hover{text-decoration:underline}
+ #fm-mission .sponsor-contact{padding-top:22px;border-top:1px solid #ffffff28;overflow-wrap:anywhere}
+ #fm-mission .sponsor-contact a{font-weight:700;overflow-wrap:anywhere}
  #fm-mission details{margin:0;border:0;border-top:1px solid #ffffff28;background:none;padding:0}
  #fm-mission details:first-of-type{margin-top:26px}
  #fm-mission summary{display:list-item;cursor:pointer;font-weight:700;color:#fffaf1;line-height:1.45;padding:17px 0}
@@ -56,6 +58,7 @@
 <p>Sponsorships would match the page you’re viewing. For example, a music equipment maker could sponsor a sound library. We won’t sell your personal data or upload private recordings, artwork or projects for advertising.</p></details>
 <details><summary>How would sponsorships help?</summary>
 <p>Hosting and security come first. If sponsorships cover those costs, we’d put additional funding toward bringing FREEMIX to more devices, expanding creative libraries and supporting optional services such as cloud storage and collaboration.</p></details>
+<p class="sponsor-contact">For sponsorship inquiries, email <a href="mailto:freemusicfreegame@gmail.com">freemusicfreegame@gmail.com</a>.</p>
 </div></section>
 <section><h2>What works today</h2><div><p>You can start with a drum pattern in LAB, bring it into STUDIO and record vocals over it. Line up your takes, adjust the volume as the song plays and export the mix as a WAV. Your editable project stays in your browser, and you can download a backup.</p>
 <p>Take that track into DECKS to cue it up, match the beat and record a DJ set. Listen in PLAYER with visuals that react to the music. When you’re ready for cover art, open ART LAB to sketch, edit a photo or combine the two in layers.</p></div></section>
