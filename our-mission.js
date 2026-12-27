@@ -27,12 +27,36 @@
  header .bar nav a#mission-tab{white-space:nowrap;flex-shrink:0}
  @media(max-width:520px){header .bar nav:has(#mission-tab){gap:1px}header .bar nav:has(#mission-tab) a{padding-inline:2px;min-width:0;font-size:10px;flex:1 0 auto}header .bar nav a#mission-tab{white-space:normal;max-width:55px;text-align:center;line-height:1.15}}
  @media(min-width:981px) and (max-width:1350px){header .bar nav:has(#mission-tab){gap:4px}header .bar nav:has(#mission-tab) a{padding-inline:5px;font-size:12px}}
+ #fm-mission #fm-ads{scroll-margin-top:80px}
+ #fm-mission .controls .ad-link{margin-left:auto;margin-right:18px;font:700 14px Manrope,Arial,sans-serif;text-decoration:none;padding:10px 0}
+ #fm-mission .ad-link:hover{text-decoration:underline}
+ #fm-mission details{margin:0;border:0;border-top:1px solid #ffffff28;background:none;padding:0}
+ #fm-mission details:first-of-type{margin-top:26px}
+ #fm-mission summary{display:list-item;cursor:pointer;font-weight:700;color:#fffaf1;line-height:1.45;padding:17px 0}
+ #fm-mission summary::marker,#fm-mission summary:hover,#fm-mission details[open] summary{color:#f8c165}
+ #fm-mission details p:last-child{padding-bottom:22px}
+ @media(max-width:370px){#fm-mission .controls .ad-link{margin-right:10px;font-size:13px}#fm-mission .controls button{padding:9px 12px}}
  </style><div class="inside">
- <div class="controls"><b>FREE<span>MIX</span></b><button type="button" autofocus>Close ×</button></div>
+ <div class="controls"><b>FREE<span>MIX</span></b><a class="ad-link" href="?mission=ads">Ad policy</a><button type="button" autofocus>Close ×</button></div>
  <section class="mission" aria-labelledby="mission-title"><h1 id="mission-title"><span class="wave" aria-hidden="true"><i style="height:4px"></i><i style="height:23px"></i><i style="height:30px"></i><i style="height:22px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:13px"></i><i style="height:7px"></i><i style="height:5px"></i><i style="height:8px"></i><i style="height:18px"></i><i style="height:22px"></i><i style="height:14px"></i><i style="height:12px"></i><i style="height:29px"></i><i style="height:32px"></i><i style="height:19px"></i><i style="height:9px"></i><i style="height:23px"></i><i style="height:23px"></i><i style="height:13px"></i><i style="height:4px"></i><i style="height:6px"></i><i style="height:7px"></i><i style="height:11px"></i><i style="height:5px"></i><i style="height:16px"></i><i style="height:27px"></i><i style="height:26px"></i></span>FREEMIX MISSION STATEMENT</h1><p><strong>FREEMIX exists to give everyone a FREE place to experience art and make their own.</strong> Our mission is to put professional creative tools within reach of anyone with an idea, from the first time they press record to the day they finish a project they’re proud of.</p></section><section><h2>Why I started</h2><div><p>I started FREEMIX because I needed a place to record my music. I’d been recording my songs on BandLab, and when I heard <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan" target="_blank" rel="noopener">Studio was leaving the FREE plan</a>, I decided to build a studio of my own.</p>
 <p>I built in premium recording and mixing tools and made them FREE. Then I got curious about other parts of music production. I wanted to make my own beats, experiment with sounds and learn how to mix a DJ set. As I explored, I kept building tools for the things I wanted to try.</p>
 <p>FREEMIX started as a place to record my own songs. Now it’s a place to explore what else I can create, and I’m happy to share it with you.</p></div></section>
 <section><h2>What FREE means</h2><div><p>I want the tools to stay FREE as you get better. You should be able to record your first take and come back years later to fine-tune a mix without hitting a paywall. That means FREE basic and advanced tools, no watermarks and no account required to create on your device. Your local projects stay private on your device.</p></div></section>
+<section id="fm-ads" aria-labelledby="fm-ads-title">
+<h2 id="fm-ads-title" tabindex="-1">Our ad policy</h2>
+<div>
+<p>FREEMIX doesn’t run ads today. If we introduce sponsorships, they’ll help keep creative tools FREE. You’ll never have to watch an ad to record a take, use a tool, save a project or export your work.</p>
+<p>There’s no room for ads in the middle of a song or a creative session. Recording, editing, mixing, performing, drawing and exporting will stay FREE of ads. You’ll be able to work offline without loading an ad.</p>
+<details><summary>Where could ads appear?</summary>
+<p>We’d allow up to two placements on Home and one in the project browser. You might also see an occasional sponsor in a library or a silent banner in PLAYER. Music would keep playing uninterrupted.</p>
+<p>We’d label every placement, generally show only one at a time and start without automatic refreshes. We’d review feedback and performance before expanding.</p></details>
+<details><summary>What’s off limits?</summary>
+<p>No fullscreen pop-ups, forced redirects, unskippable videos or autoplay sound. No ads disguised as tools. We won’t put watermarks on your work or restrict features because you use an ad blocker.</p></details>
+<details><summary>What about my privacy?</summary>
+<p>Sponsorships would match the page you’re viewing. For example, a music equipment maker could sponsor a sound library. We won’t sell your personal data or upload private recordings, artwork or projects for advertising.</p></details>
+<details><summary>How would sponsorships help?</summary>
+<p>Hosting and security come first. If sponsorships cover those costs, we’d put additional funding toward bringing FREEMIX to more devices, expanding creative libraries and supporting optional services such as cloud storage and collaboration.</p></details>
+</div></section>
 <section><h2>What works today</h2><div><p>You can start with a drum pattern in LAB, bring it into STUDIO and record vocals over it. Line up your takes, adjust the volume as the song plays and export the mix as a WAV. Your editable project stays in your browser, and you can download a backup.</p>
 <p>Take that track into DECKS to cue it up, match the beat and record a DJ set. Listen in PLAYER with visuals that react to the music. When you’re ready for cover art, open ART LAB to sketch, edit a photo or combine the two in layers.</p></div></section>
 <section><h2>Where I’m headed</h2><div><p>I’m building toward a place where one idea can take several forms. I want you to be able to turn a drawing into an animated cover, cut a lyric video to your own track or record a podcast and edit it through the transcript.</p>
@@ -48,8 +72,16 @@
  link.setAttribute('aria-controls',page.id);
  link.innerHTML='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12h3l3-8 5 16 3-8h4"/></svg><span>OUR MISSION</span>';
  const hasMission=()=>new URLSearchParams(location.search).has('mission');
+ function showAds(){
+   page.querySelector('#fm-ads-title').focus({preventScroll:true});
+   page.querySelector('#fm-ads').scrollIntoView({block:'start'});
+ }
+ page.querySelector('.ad-link').onclick=e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+   e.preventDefault();showAds();
+ };
  function sync(){
-   if(hasMission()&&!page.open){page.showModal();page.scrollTop=0;}
+   if(hasMission()&&!page.open){page.showModal();page.scrollTop=0;if(new URLSearchParams(location.search).get('mission')==='ads')showAds();}
    else if(!hasMission()&&page.open)page.close();
  }
  function dismiss(){
