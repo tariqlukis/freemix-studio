@@ -1,0 +1,1 @@
+import{c}from"./index-90yLjiRl.js";const e=[["circle",{cx:"12",cy:"12",r:"10",key:"1mglay"}]],t=c("circle",e);const o=[["rect",{width:"18",height:"18",x:"3",y:"3",rx:"2",key:"afitv7"}]],i=c("square",o);export{t as C,i as S};

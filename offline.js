@@ -1,4 +1,4 @@
-const cacheName='freemix-public-0d918b04f3b55878', files=["/our-mission.js","/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/check-B-AfqjaK.js","/assets/CreatorLab-8ETrtaDR.js","/assets/CreatorLab-DrAoHRT9.css","/assets/CreatorPlayer-bVJX_m7Q.js","/assets/CreatorPlayer-cdJR5fPM.css","/assets/DJ-DV_xdfaW.js","/assets/DJ-jHFLEj3t.css","/assets/folder-open-DY9MeKRg.js","/assets/globe-NS57tPIL.js","/assets/index-BdyOMSsx.js","/assets/index-CknehqHu.css","/assets/jpegDimensions-QTHxmYKn.js","/assets/Lab-BThWQfSh.css","/assets/Lab-DgrNQe09.js","/assets/loudness-worker-CpgaIQpv.js","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2","/assets/maximize-CWNIIAjq.js","/assets/mediaLibrary-meSg4Cn1.js","/assets/MediaPages-D_lYgDsv.css","/assets/MediaPages-X5oNNS51.js","/assets/playerPlaylists-Ulv1jTJd.js","/assets/repeat-C34Pq3Zo.js","/assets/rhymeSounds-Cbnq3pFt.js","/assets/riq-homie-cover-CL43k26s.webp","/assets/rotate-cw-CawSc_G3.js","/assets/SavedSets-CeRGe11V.js","/assets/SavedSets-De_aWtpD.css","/assets/scissors-DxrYQwHR.js","/assets/separate-CX2tF7dm.js","/assets/separate-uttDGOM5.css","/assets/square-I3sSIB_c.js","/assets/Studio-BfOVlace.js","/assets/Studio-WNdEeSlQ.css"];
+const cacheName='freemix-public-8be85bf75d559eb9', files=["/our-mission.js","/","/app.webmanifest","/mixer.svg","/app-192.png","/app-512.png","/assets/check-DwZBJ1WN.js","/assets/CreatorLab-CeDMyaII.js","/assets/CreatorLab-DrAoHRT9.css","/assets/CreatorPlayer-Bk7tgMdB.js","/assets/CreatorPlayer-cdJR5fPM.css","/assets/DJ-Cptj2RzU.css","/assets/DJ-J1Wb1AtE.js","/assets/folder-open-DS6rGFmp.js","/assets/globe-Dy6t4VAz.js","/assets/index-90yLjiRl.js","/assets/index-Bwd112Ga.css","/assets/jpegDimensions-UuOBYayc.js","/assets/Lab-D80xsq25.css","/assets/Lab-J31Yz8lL.js","/assets/loudness-worker-CpgaIQpv.js","/assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2","/assets/manrope-greek-wght-normal-DYTlBpHj.woff2","/assets/manrope-latin-ext-wght-normal-C-cYlMBm.woff2","/assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2","/assets/manrope-vietnamese-wght-normal-CYN2vEce.woff2","/assets/maximize-C_aJnD1Q.js","/assets/mediaLibrary-BlOXAKKx.js","/assets/MediaPages-C87pVgMn.js","/assets/MediaPages-D_lYgDsv.css","/assets/playerPlaylists-C7IaH8BC.js","/assets/repeat-D5O0Jdwb.js","/assets/rhymeSounds-Cbnq3pFt.js","/assets/riq-homie-cover-CL43k26s.webp","/assets/rotate-cw-BTQPYpc1.js","/assets/SavedSets-De_aWtpD.css","/assets/SavedSets-kHgOJOuV.js","/assets/scissors-DYXA5oej.js","/assets/separate-uttDGOM5.css","/assets/separate-zG4oh5_6.js","/assets/square-6-l-iJvJ.js","/assets/Studio-COubODPr.js","/assets/Studio-WNdEeSlQ.css"];
 const sampleFiles={"/samples/Bodega-Polaroids.mp3":{"size":971756,"digest":"a96be875e8d892f32a2629ca14711572382cbb43b3feb0671b8e50907ce4a34c","cache":"freemix-samples-Bodega-Polaroids-a96be875e8d892f32a2629ca14711572382cbb43b3feb0671b8e50907ce4a34c"},"/samples/Black-Ice-on-Mars.mp3":{"size":950876,"digest":"7fa0470c73ec417935353e2b36917adb6e61a6fbd4c94e8dc03ea3dc39e6f6ca","cache":"freemix-samples-Black-Ice-on-Mars-7fa0470c73ec417935353e2b36917adb6e61a6fbd4c94e8dc03ea3dc39e6f6ca"},"/samples/Room-404-Is-Dancing.mp3":{"size":944588,"digest":"658b9c759b16827920e6b14e465bed813e0b60e71de2dfffa3f7da5a249e0680","cache":"freemix-samples-Room-404-Is-Dancing-658b9c759b16827920e6b14e465bed813e0b60e71de2dfffa3f7da5a249e0680"},"/samples/Mango-Tree-Radio.mp3":{"size":847772,"digest":"9c15f3b30e81ab351df9f1ffa6bea0cc0cb241914581e3c85da6f3667e4630d8","cache":"freemix-samples-Mango-Tree-Radio-9c15f3b30e81ab351df9f1ffa6bea0cc0cb241914581e3c85da6f3667e4630d8"},"/samples/Last-Train-to-Orbit.mp3":{"size":1061612,"digest":"49009cf9bc6ddee9d12df42c0d9e995ddfb4096a7589020f3ba14571aa6bc70c","cache":"freemix-samples-Last-Train-to-Orbit-49009cf9bc6ddee9d12df42c0d9e995ddfb4096a7589020f3ba14571aa6bc70c"}};
 // Only assets from the public build belong here. Audio and projects stay in IndexedDB.
 self.addEventListener("install", (event) => {
@@ -17,6 +17,10 @@ self.addEventListener("install", (event) => {
       ),
   );
 });
+// Retain old, content-addressed chunks for workspaces left open across a
+// confirmed update. A later activation with no peers reclaims those chunks.
+const assetPath=/^assets\/[^/]+\.(?:css|js|woff2?|png|svg|webp|jpe?g)$/;
+let peerIds=[];
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     (async () => {
@@ -38,8 +42,9 @@ self.addEventListener("activate", (event) => {
           const owned = keys.filter(({url}) => {
             if (!url.startsWith(scope)) return false;
             const path = url.slice(scope.length);
+            if (shell && peerIds.length && assetPath.test(path) && !files.includes("/"+path)) return false;
             return sample ? /^samples\/[^/]+\.mp3$/.test(path)
-              : !path.includes("/") || path.startsWith("assets/");
+              : files.includes("/"+path) || assetPath.test(path);
           });
           if (owned.length === keys.length && keys.length) await caches.delete(name);
           else await Promise.all(owned.map(request => cache.delete(request)));
@@ -48,6 +53,13 @@ self.addEventListener("activate", (event) => {
         }
       }
       await self.clients.claim();
+      for(const id of peerIds){
+        try{
+          const client=await self.clients.get(id);
+          if(client?.url.startsWith(self.registration.scope))client.postMessage({type:"FREEMIX_RETIRE_IDLE"});
+        }catch{ /* A tab can disappear while activation is in progress. */ }
+      }
+      peerIds=[];
     })(),
   );
 });
@@ -86,9 +98,25 @@ self.addEventListener("fetch", (event) => {
     })());
     return;
   }
-  if (!files.includes(path)) return;
+  if (!files.includes(path)) {
+    if(assetPath.test(relative.slice(1)) && !url.search){
+      event.respondWith(caches.match(req).catch(()=>undefined).then(old=>old||fetch(req)));
+    }
+    return;
+  }
   event.respondWith(
     (async () => {
+      // Refreshes and fresh launches revalidate only the tiny entry document.
+      // Existing tabs keep their content-addressed bundles and editing state.
+      if (path === "/" && req.mode === "navigate") {
+        const deadline = new AbortController();
+        const timer = setTimeout(() => deadline.abort(), 4000);
+        try {
+          const live = await fetch(req, {cache:"no-cache",signal:deadline.signal});
+          if (live.ok && !live.redirected && live.headers.get("Content-Type")?.includes("text/html")) return live;
+        } catch { /* Offline or slow connection. Use the complete saved release. */ }
+        finally { clearTimeout(timer); }
+      }
       try {
         const cache = await caches.open(cacheName);
         const saved = await cache.match(
@@ -105,16 +133,17 @@ self.addEventListener("fetch", (event) => {
 
 
 // A waiting worker must never force-reload an active Studio or Decks window.
-// Only the explicit Home update action can request activation, and only with one app window.
+// Only a confirmed Settings action requests early activation. Recheck all open windows.
 self.addEventListener("message", (event) => {
   if (event.data?.type !== "FREEMIX_ACTIVATE_UPDATE" || !event.ports[0]) return;
   event.waitUntil((async () => {
     const windows = (await self.clients.matchAll({ type: "window", includeUncontrolled: true }))
       .filter(client => client.url.startsWith(self.registration.scope));
-    if (windows.length !== 1 || windows[0].id !== event.source?.id) {
-      event.ports[0].postMessage({ status: "other-tabs" });
+    if (!windows.some(client=>client.id===event.source?.id)) {
+      event.ports[0].postMessage({ status: "invalid-source" });
       return;
     }
+    peerIds=windows.filter(client=>client.id!==event.source.id).map(client=>client.id);
     event.ports[0].postMessage({ status: "activate" });
     await self.skipWaiting();
   })());
