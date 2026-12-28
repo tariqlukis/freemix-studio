@@ -38,7 +38,12 @@
  #fm-mission summary::marker,#fm-mission summary:hover,#fm-mission details[open] summary{color:#f8c165}
  #fm-mission details p:last-child{padding-bottom:22px}
  @media(max-width:370px){#fm-mission .controls .ad-link{margin-right:10px;font-size:13px}#fm-mission .controls button{padding:9px 12px}}
- </style><div class="inside">
+ </style>`;
+ document.body.append(page);
+ // Keep the navigation styles active but defer the long article until first open.
+ function prepare(){
+   if(page.querySelector(".inside"))return;
+   page.insertAdjacentHTML("beforeend",`<div class="inside">
  <div class="controls"><b>FREE<span>MIX</span></b><a class="ad-link" href="?mission=ads">Ad Policy</a><button type="button" autofocus>Close ×</button></div>
  <section class="mission" aria-labelledby="mission-title"><h1 id="mission-title"><span class="wave" aria-hidden="true"><i style="height:4px"></i><i style="height:23px"></i><i style="height:30px"></i><i style="height:22px"></i><i style="height:7px"></i><i style="height:12px"></i><i style="height:13px"></i><i style="height:7px"></i><i style="height:5px"></i><i style="height:8px"></i><i style="height:18px"></i><i style="height:22px"></i><i style="height:14px"></i><i style="height:12px"></i><i style="height:29px"></i><i style="height:32px"></i><i style="height:19px"></i><i style="height:9px"></i><i style="height:23px"></i><i style="height:23px"></i><i style="height:13px"></i><i style="height:4px"></i><i style="height:6px"></i><i style="height:7px"></i><i style="height:11px"></i><i style="height:5px"></i><i style="height:16px"></i><i style="height:27px"></i><i style="height:26px"></i></span>FREEMIX MISSION STATEMENT</h1><p><strong>FREEMIX gives everyone a FREE place to make music and visual art.</strong> Our mission is to keep the tools you need within reach as your skills grow. You can write your first verse, produce the track and design the cover in one browser, with no account, watermark or paywall.</p></section><section><h2>Why I Started</h2><div><p>I started FREEMIX because I needed a place to record my music. I’d been recording my songs on BandLab, and when I heard <a href="https://help.bandlab.com/hc/en-us/articles/63415042774553-An-update-to-BandLab-s-Free-Plan" target="_blank" rel="noopener">Studio was leaving the FREE plan</a>, I decided to build a studio of my own.</p>
 <p>I built in premium recording and mixing tools and made them FREE. Then I got curious about other parts of music production. I wanted to make my own beats, experiment with sounds and learn how to mix a DJ set. As I explored, I kept building tools for the things I wanted to try.</p>
@@ -67,8 +72,10 @@
 <section><h2>Where I’m Headed</h2><div><p>I want to make it easier to finish a song across sessions. I’m focusing on how reliably a mix sounds the same when you reopen it or export it, and how easily you can move sounds between LAB, STUDIO, PLAYER and DJ.</p>
 <p>I also want to take the artwork further. Imagine drawing a cover in ART LAB, animating it and timing the lyrics you wrote in BARS to the recording. Beyond music, I want to bring in podcast editing by transcript, comics, 3D modeling and animation. The advanced tools should stay FREE, too.</p></div></section>
 
- </div>`;
- document.body.append(page);
+ </div>`);
+   page.querySelector("button").onclick=dismiss;
+   page.querySelector(".ad-link").onclick=openAds;
+ }
  const link=document.createElement('a');
  link.id='mission-tab';
  link.href='?mission';
@@ -80,12 +87,12 @@
    page.querySelector('#fm-ads-title').focus({preventScroll:true});
    page.querySelector('#fm-ads').scrollIntoView({block:'start'});
  }
- page.querySelector('.ad-link').onclick=e=>{
+ function openAds(e){
    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
    e.preventDefault();showAds();
  };
  function sync(){
-   if(hasMission()&&!page.open){page.showModal();page.scrollTop=0;if(new URLSearchParams(location.search).get('mission')==='ads')showAds();}
+   if(hasMission()&&!page.open){prepare();page.showModal();page.scrollTop=0;if(new URLSearchParams(location.search).get('mission')==='ads')showAds();}
    else if(!hasMission()&&page.open)page.close();
  }
  function dismiss(){
@@ -99,7 +106,6 @@
    const url=new URL(location.href);url.searchParams.set('mission','');
    history.pushState({missionFromApp:true},'',url);sync();
  });
- page.querySelector('button').onclick=dismiss;
  page.oncancel=e=>{e.preventDefault();dismiss()};
  page.addEventListener('keydown',e=>e.stopPropagation());
  window.addEventListener('popstate',sync);
