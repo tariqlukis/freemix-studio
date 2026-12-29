@@ -8,11 +8,21 @@
     <meta name="theme-color" content="#17171c" />
     <title>FREEMIX · Where creativity sounds FREE.</title>
     <link rel="icon" href="/freemix-studio/mixer.svg" />
-    <script type="module" crossorigin src="/freemix-studio/assets/index-90yLjiRl.js"></script>
-    <link rel="stylesheet" crossorigin href="/freemix-studio/assets/index-Bwd112Ga.css">
+    <script type="module" crossorigin src="/freemix-studio/assets/index-DpdMYX6k.js"></script>
+    <link rel="stylesheet" crossorigin href="/freemix-studio/assets/index-DElrneri.css">
   <script defer src="/freemix-studio/our-mission.js?v=12.1"></script>
   </head>
   <body style="margin: 0">
-    <div id="root"></div>
+    <div id="root">
+      <main id="startup-help" hidden style="margin:15vh auto;padding:24px;max-width:30rem;font:16px/1.5 system-ui;color:#fff;background:#17171c;border-radius:16px">
+        <strong>FREEMIX</strong>
+        <p role="status">Still loading. Check your connection and try again.</p>
+        <button type="button" onclick="location.reload()" style="padding:12px 18px;border:0;border-radius:8px;background:#ffcf68;color:#17171c;font:inherit">Retry loading</button>
+      </main>
+    </div>
+    <script>
+      // React removes this fallback when the first screen is ready.
+      setTimeout(() => document.getElementById("startup-help")?.removeAttribute("hidden"), 6000)
+    </script>
   </body>
 </html>
