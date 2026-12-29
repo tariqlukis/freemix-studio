@@ -66,11 +66,17 @@
 <p>Hosting and security come first. If sponsorships cover those costs, we’d put additional funding toward bringing FREEMIX to more devices, expanding creative libraries and supporting optional services such as cloud storage and collaboration.</p></details>
 <p class="sponsor-contact">For sponsorship inquiries, email <a href="mailto:freemusicfreegame@gmail.com">freemusicfreegame@gmail.com</a>.</p>
 </div></section>
-<section><h2>What Works Today</h2><div><p>Start with a line in BARS. Save lyrics and notes, look for rhymes or write alongside the moving clouds in FREEPLAY. In LAB, build a beat with drum pads, the step sequencer or the piano roll. Send it to STUDIO as a mix or as separate tracks.</p>
-<p>Record vocals in STUDIO, line up takes and automate volume. Export a WAV to share and download a .freemix backup to keep editing. In PLAYER, organize your tracks into playlists and listen with visuals that react to the music.</p>
-<p>Practice transitions in DJ, record a set or connect two compatible MIDI controllers to play together on one computer. In ART LAB, sketch in Draw, crop a photo or use layers, masks and color curves in Photo Pro to make the cover.</p></div></section>
-<section><h2>Where I’m Headed</h2><div><p>I want to make it easier to finish a song across sessions. I’m focusing on how reliably a mix sounds the same when you reopen it or export it, and how easily you can move sounds between LAB, STUDIO, PLAYER and DJ.</p>
-<p>I also want to take the artwork further. Imagine drawing a cover in ART LAB, animating it and timing the lyrics you wrote in BARS to the recording. Beyond music, I want to bring in podcast editing by transcript, comics, 3D modeling and animation. The advanced tools should stay FREE, too.</p></div></section>
+<section><h2>What Works Today</h2><div><p>FREEMIX gives you a creative workspace to take an idea from the first lyric to the finished song and its artwork.</p>
+<p>Start in BARS with songwriting suggestions, rhyme tools and original song ideas. Explore FREEPLAY with music-reactive clouds and an interactive globe that inspires you to write.</p>
+<p>Build beats in LAB, record melodies with a MIDI keyboard and draw notes directly into the piano roll. Bring everything into STUDIO to record vocals, arrange tracks, mix and export your music.</p>
+<p>Organize your music in PLAYER or mix your own library in DJ with automatic BPM detection, color-coded song sections, vinyl scratching, controller support and live recording.</p>
+<p>Create your own cover in ART LAB with drawing tools, photo editing, editable layers, text effects, vector shapes and professional color controls.</p>
+<p>Everything runs in your browser. No account, subscription, watermark or paywall.</p></div></section>
+<section><h2>Where I’m Headed</h2><div><p>I want FREEMIX to become a complete creative platform where anyone can turn an idea into something they're proud to share, regardless of their experience or budget.</p>
+<p>I'm working toward more powerful music production, smarter on-device creative tools, more accurate audio analysis and a mobile experience designed specifically for creators.</p>
+<p>I also want to expand beyond music. Animated album covers, synchronized lyric videos, podcast editing, digital illustration, comics, 3D modeling and animation are all part of the bigger vision.</p>
+<p>I want someone to discover FREEMIX while making their first beat and still find reasons to use it years later as an experienced creator.</p>
+<p><strong>The tools will keep getting better. Access to them will stay FREE.</strong></p></div></section>
 
  </div>`);
    page.querySelector("button").onclick=dismiss;
